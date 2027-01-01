@@ -1,0 +1,24 @@
+--- a/scripts/rsl_rl/train_sfyg_student.py
++++ b/scripts/rsl_rl/train_sfyg_student.py
+@@ -99,6 +99,10 @@
+                             arm_data = term._asset.data
+                             q_error = (arm_data.joint_pos[:,term.arm_ids]-term.nominal[:,:6]).cpu().tolist()
+                             dq_arm = arm_data.joint_vel[:,term.arm_ids].cpu().tolist()
++                            # Snapshot before env.step can update the drive target or reset the scene.
++                            q_arm = arm_data.joint_pos[:, term.arm_ids].cpu().tolist()
++                            nominal_arm = term.nominal[:, :6].cpu().tolist()
++                            drive_target = arm_data.joint_pos_target[:, term.arm_ids].cpu().tolist()
+                             arm_names = [arm_data.joint_names[j] for j in term.arm_ids]
+                         teacher_cmd = process_action(teacher_raw,times,settings)
+                         student_cmd = process_action(student_raw,times,settings)
+@@ -122,6 +126,10 @@
+                             rows[i].append(row)
+                             if args.record_arm_hold:
+                                 row.update(tick=step, action_time_s=step*settings.dt, arm_names=arm_names,
++                                           reset_frame=(step == 0), control_dt_s=float(env.step_dt),
++                                           pre_arm_position_rad=q_arm[i], nominal_arm_rad=nominal_arm[i],
++                                           pre_drive_target_rad=drive_target[i],
++                                           pre_estimator_input=pre[i, :144].cpu().tolist(),
+                                            pre_arm_error_rad=q_error[i], pre_arm_velocity_rad_s=dq_arm[i])
+                             if args.diagnose_4n:
+                                 row.update(action_time_s=float(times[i]),student_raw_vx=float(student_raw[i,0]),
