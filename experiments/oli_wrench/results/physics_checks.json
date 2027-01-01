@@ -1,0 +1,251 @@
+{
+  "mujoco": "3.2.7",
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "nq": 143,
+  "nv": 128,
+  "nu": 62,
+  "free_linear_world_and_angular_body_checked": true,
+  "arm_joint_vel_indices": [
+    [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    [
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    [
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114
+    ],
+    [
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121
+    ]
+  ],
+  "min_eigenvalue_M_one_frame": 1.999892095329567e-06,
+  "max_asymmetry_M": 0.0,
+  "local_methods_invariant_to_object_sensor_perturbation": true,
+  "max_abs_prefix_diff": {
+    "65": 0.0,
+    "140": 0.0,
+    "141": 0.0,
+    "299": 0.0,
+    "521": 0.0
+  },
+  "episodes": [
+    {
+      "run": "dev0",
+      "ground_truth_virtual_work_max": 8.881784197001252e-16,
+      "contact_closure_max": 1.4210854715202004e-14,
+      "v_quaternion_diff_max": 1.1093903573566877e-13,
+      "min_sigma": 0.09421077591532205,
+      "extra_steps": 0,
+      "arm_joint_residual_rms_Nm": 5.764320686846267e-16,
+      "arm_joint_residual_peak_Nm": 1.3766765505351941e-14,
+      "object_force_rms_N": 1.7395100667409852e-06,
+      "object_torque_rms_Nm": 6.591289852054397e-06
+    },
+    {
+      "run": "dev1",
+      "ground_truth_virtual_work_max": 8.881784197001252e-16,
+      "contact_closure_max": 1.4210854715202004e-14,
+      "v_quaternion_diff_max": 1.108696467966297e-13,
+      "min_sigma": 0.09281009913243281,
+      "extra_steps": 0,
+      "arm_joint_residual_rms_Nm": 2.4711559300642977e-15,
+      "arm_joint_residual_peak_Nm": 2.398081733190338e-14,
+      "object_force_rms_N": 5.170081175421655e-05,
+      "object_torque_rms_Nm": 0.00013845357784249371
+    },
+    {
+      "run": "dev2",
+      "ground_truth_virtual_work_max": 8.881784197001252e-16,
+      "contact_closure_max": 1.4210854715202004e-14,
+      "v_quaternion_diff_max": 1.309750918832009e-13,
+      "min_sigma": 0.09281915720037025,
+      "extra_steps": 0,
+      "arm_joint_residual_rms_Nm": 2.773074332670184e-15,
+      "arm_joint_residual_peak_Nm": 1.9539925233402755e-14,
+      "object_force_rms_N": 9.325385184001408e-05,
+      "object_torque_rms_Nm": 0.00021206872691648105
+    },
+    {
+      "run": "stand_0",
+      "ground_truth_virtual_work_max": 8.881784197001252e-16,
+      "contact_closure_max": 1.4210854715202004e-14,
+      "v_quaternion_diff_max": 1.1087138152010567e-13,
+      "min_sigma": 0.09425625940961956,
+      "extra_steps": 0,
+      "arm_joint_residual_rms_Nm": 6.033125103875097e-16,
+      "arm_joint_residual_peak_Nm": 1.199040866595169e-14,
+      "object_force_rms_N": 3.872865280617122e-14,
+      "object_torque_rms_Nm": 9.282450505245825e-06
+    },
+    {
+      "run": "stand_1",
+      "ground_truth_virtual_work_max": 8.881784197001252e-16,
+      "contact_closure_max": 2.1316282072803006e-14,
+      "v_quaternion_diff_max": 1.1070658278988788e-13,
+      "min_sigma": 0.0937582045860319,
+      "extra_steps": 0,
+      "arm_joint_residual_rms_Nm": 5.899326536317069e-16,
+      "arm_joint_residual_peak_Nm": 1.199040866595169e-14,
+      "object_force_rms_N": 1.3115416967652504e-05,
+      "object_torque_rms_Nm": 1.86469209645565e-05
+    },
+    {
+      "run": "stand_2",
+      "ground_truth_virtual_work_max": 8.881784197001252e-16,
+      "contact_closure_max": 1.4210854715202004e-14,
+      "v_quaternion_diff_max": 1.1093122948002687e-13,
+      "min_sigma": 0.09382823550679215,
+      "extra_steps": 0,
+      "arm_joint_residual_rms_Nm": 5.590922679314705e-16,
+      "arm_joint_residual_peak_Nm": 9.769962616701378e-15,
+      "object_force_rms_N": 1.2790857469055383e-05,
+      "object_torque_rms_Nm": 1.817386398556324e-05
+    },
+    {
+      "run": "slow_0",
+      "ground_truth_virtual_work_max": 8.881784197001252e-16,
+      "contact_closure_max": 1.4210854715202004e-14,
+      "v_quaternion_diff_max": 1.109667913112844e-13,
+      "min_sigma": 0.0921293714388777,
+      "extra_steps": 0,
+      "arm_joint_residual_rms_Nm": 3.145204226024687e-15,
+      "arm_joint_residual_peak_Nm": 2.4868995751603507e-14,
+      "object_force_rms_N": 3.957270921757085e-14,
+      "object_torque_rms_Nm": 5.526397908389097e-05
+    },
+    {
+      "run": "slow_1",
+      "ground_truth_virtual_work_max": 8.881784197001252e-16,
+      "contact_closure_max": 1.4210854715202004e-14,
+      "v_quaternion_diff_max": 1.1099454688690003e-13,
+      "min_sigma": 0.09231238518559699,
+      "extra_steps": 0,
+      "arm_joint_residual_rms_Nm": 3.3025570830704623e-15,
+      "arm_joint_residual_peak_Nm": 2.4424906541753444e-14,
+      "object_force_rms_N": 5.628879351880497e-05,
+      "object_torque_rms_Nm": 8.774652416677907e-05
+    },
+    {
+      "run": "slow_2",
+      "ground_truth_virtual_work_max": 1.3322676295501878e-15,
+      "contact_closure_max": 1.4210854715202004e-14,
+      "v_quaternion_diff_max": 1.1102230246251565e-13,
+      "min_sigma": 0.09230460087051966,
+      "extra_steps": 0,
+      "arm_joint_residual_rms_Nm": 3.4733399911444235e-15,
+      "arm_joint_residual_peak_Nm": 2.7533531010703882e-14,
+      "object_force_rms_N": 6.869664680234188e-05,
+      "object_torque_rms_Nm": 0.00010344626543147136
+    },
+    {
+      "run": "turn_0",
+      "ground_truth_virtual_work_max": 1.7763568394002505e-15,
+      "contact_closure_max": 1.4210854715202004e-14,
+      "v_quaternion_diff_max": 1.3589129821411916e-13,
+      "min_sigma": 0.09215558190032506,
+      "extra_steps": 0,
+      "arm_joint_residual_rms_Nm": 3.4636875453611276e-15,
+      "arm_joint_residual_peak_Nm": 2.5757174171303632e-14,
+      "object_force_rms_N": 3.84060303537427e-14,
+      "object_torque_rms_Nm": 0.0002634891581389626
+    },
+    {
+      "run": "turn_1",
+      "ground_truth_virtual_work_max": 8.881784197001252e-16,
+      "contact_closure_max": 1.4210854715202004e-14,
+      "v_quaternion_diff_max": 1.10772502281975e-13,
+      "min_sigma": 0.09225842036757288,
+      "extra_steps": 0,
+      "arm_joint_residual_rms_Nm": 3.5198969064480485e-15,
+      "arm_joint_residual_peak_Nm": 2.842170943040401e-14,
+      "object_force_rms_N": 0.00013207850252266356,
+      "object_torque_rms_Nm": 0.00022697590870002243
+    },
+    {
+      "run": "turn_2",
+      "ground_truth_virtual_work_max": 1.7763568394002505e-15,
+      "contact_closure_max": 2.1316282072803006e-14,
+      "v_quaternion_diff_max": 1.3192225090108423e-13,
+      "min_sigma": 0.09193269977935233,
+      "extra_steps": 43,
+      "arm_joint_residual_rms_Nm": 3.3415665505741706e-15,
+      "arm_joint_residual_peak_Nm": 2.842170943040401e-14,
+      "object_force_rms_N": 0.00019954788322008434,
+      "object_torque_rms_Nm": 0.00030749832327925614
+    },
+    {
+      "run": "slow_3",
+      "ground_truth_virtual_work_max": 8.881784197001252e-16,
+      "contact_closure_max": 1.4210854715202004e-14,
+      "v_quaternion_diff_max": 1.109667913112844e-13,
+      "min_sigma": 0.09181411791607288,
+      "extra_steps": 0,
+      "arm_joint_residual_rms_Nm": 4.22547510612165e-15,
+      "arm_joint_residual_peak_Nm": 3.019806626980426e-14,
+      "object_force_rms_N": 2.5871125493305773e-05,
+      "object_torque_rms_Nm": 6.723705338074806e-05
+    },
+    {
+      "run": "slow_4",
+      "ground_truth_virtual_work_max": 1.3322676295501878e-15,
+      "contact_closure_max": 1.4210854715202004e-14,
+      "v_quaternion_diff_max": 1.1095985241738049e-13,
+      "min_sigma": 0.09164587611811266,
+      "extra_steps": 0,
+      "arm_joint_residual_rms_Nm": 3.998245492079645e-15,
+      "arm_joint_residual_peak_Nm": 2.6645352591003757e-14,
+      "object_force_rms_N": 2.757190599121431e-05,
+      "object_torque_rms_Nm": 7.08369732519843e-05
+    },
+    {
+      "run": "turn_3",
+      "ground_truth_virtual_work_max": 1.7763568394002505e-15,
+      "contact_closure_max": 1.4210854715202004e-14,
+      "v_quaternion_diff_max": 1.305414110142067e-13,
+      "min_sigma": 0.09076667152195467,
+      "extra_steps": 145,
+      "arm_joint_residual_rms_Nm": 4.248106395714972e-15,
+      "arm_joint_residual_peak_Nm": 2.930988785010413e-14,
+      "object_force_rms_N": 0.00013267361962610732,
+      "object_torque_rms_Nm": 0.0003546080330317544
+    },
+    {
+      "run": "turn_4",
+      "ground_truth_virtual_work_max": 1.7763568394002505e-15,
+      "contact_closure_max": 1.4210854715202004e-14,
+      "v_quaternion_diff_max": 1.1660811205516097e-13,
+      "min_sigma": 0.09101951504933627,
+      "extra_steps": 596,
+      "arm_joint_residual_rms_Nm": 4.604730330397337e-15,
+      "arm_joint_residual_peak_Nm": 4.440892098500626e-14,
+      "object_force_rms_N": 0.0001527132955419703,
+      "object_torque_rms_Nm": 0.00040937491407886127
+    }
+  ]
+}

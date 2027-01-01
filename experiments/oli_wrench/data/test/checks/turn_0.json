@@ -1,0 +1,24 @@
+{
+  "name": "turn_0",
+  "mass": 4.0,
+  "com_y": 0.0,
+  "compiled_ipos": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "case": "turn",
+  "speed_input": 0.22,
+  "rate": 5.0,
+  "steps": 7000,
+  "extra_steps": 0,
+  "max_actuator_error": 0.0,
+  "box_xy_delta": [
+    0.7232041125892535,
+    0.18098543314532684
+  ],
+  "yaw_deg": 23.08428413479294,
+  "support_A_N": 19.293555358361836,
+  "support_B_N": 19.96280309634299,
+  "wall_s": 14.070203700001002
+}

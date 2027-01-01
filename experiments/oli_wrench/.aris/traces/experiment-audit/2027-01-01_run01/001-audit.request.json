@@ -1,0 +1,33 @@
+{
+  "executor": "codex",
+  "executor_model": "GPT-6 (Codex)",
+  "executor_family": "openai",
+  "executor_model_source": "caller-declared",
+  "call_number": 1,
+  "purpose": "audit",
+  "agent_id": "/root/wrench_audit",
+  "thread_id": "/root/wrench_audit",
+  "timestamp": null,
+  "recorded_at": "2027-01-01T12:39:06+08:00",
+  "tool": "spawn_agent",
+  "model": null,
+  "effort": "ultra",
+  "backend": "codex",
+  "requested_reviewer_model": "gpt-6-astra",
+  "reported_reviewer_model": null,
+  "reviewer_model": "gpt-6-astra",
+  "reviewer_model_source": "requested",
+  "model_family": "openai",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "review_positive": false,
+  "verdict": "WARN",
+  "duration_ms": null,
+  "status": "ok",
+  "files_referenced": [
+    "hashes.json (primary data, except gate.csv)"
+  ],
+  "prompt": "ARIS experiment-audit. You are a fresh experiment integrity auditor. Do not edit files. Read the scripts directly and check the evidence in E:\\Research\\ARIS\\OliCarry\\wrench. Files: common.py, collect.py, signals.py, estimators.py, train.py, predict.py, evaluate.py, verify.py, benchmark.py, diagnostics.py, holdout.py, refine-logs/EXPERIMENT_PLAN.md, refine-logs/EXPERIMENT_TRACKER.md, results/{summary.csv,axes.csv,per_run.csv,physics_checks.json,timing.json,calibration.csv,diagnostics.csv,holdout.csv}, model/{hyperparameters.json,train_sweep.json,ridge.npz}, data/{train,test}/{gt,checks,kinematics}, cache/{train,test}, pred. Reference runtime E:\\anaconda3\\python.exe -B. Audit checklist A ground truth provenance and leakage, B normalization/metrics, C actual result files and numbers, D dead code/unused metrics, E scope/claim limits, F evaluation type. Check all listed script logic line by line, sample raw files and cross-check important values. Return compact Chinese audit with PASS/WARN/FAIL per item and overall, specific evidence file:line, limitations and any necessary fixes. Only audit, do not rerun writes, do not delegate."
+}

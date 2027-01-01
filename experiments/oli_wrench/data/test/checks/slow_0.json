@@ -1,0 +1,24 @@
+{
+  "name": "slow_0",
+  "mass": 4.0,
+  "com_y": 0.0,
+  "compiled_ipos": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "case": "slow",
+  "speed_input": 0.22,
+  "rate": 0.0,
+  "steps": 7000,
+  "extra_steps": 0,
+  "max_actuator_error": 0.0,
+  "box_xy_delta": [
+    0.6971401890849841,
+    -0.04013596431014565
+  ],
+  "yaw_deg": 0.17604069916582588,
+  "support_A_N": 19.75483855129178,
+  "support_B_N": 19.48868363597639,
+  "wall_s": 15.066644699996687
+}

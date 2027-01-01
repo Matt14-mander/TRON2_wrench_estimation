@@ -1,0 +1,24 @@
+{
+  "name": "turn_8",
+  "mass": 4.0,
+  "com_y": -0.12,
+  "compiled_ipos": [
+    0.0,
+    -0.12,
+    0.0
+  ],
+  "case": "turn",
+  "speed_input": 0.28,
+  "rate": 6.5,
+  "steps": 7000,
+  "extra_steps": 704,
+  "max_actuator_error": 0.0,
+  "box_xy_delta": [
+    0.9874958728130522,
+    0.4045733821624525
+  ],
+  "yaw_deg": 29.57445946112111,
+  "support_A_N": 16.008273419881952,
+  "support_B_N": 23.337333895891767,
+  "wall_s": 10.270935799999279
+}

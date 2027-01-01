@@ -1,0 +1,24 @@
+{
+  "name": "dev2",
+  "mass": 3.7,
+  "com_y": 0.1,
+  "compiled_ipos": [
+    0.0,
+    0.1,
+    0.0
+  ],
+  "case": "turn",
+  "speed_input": 0.18,
+  "rate": 4.0,
+  "steps": 7000,
+  "extra_steps": 0,
+  "max_actuator_error": 0.0,
+  "box_xy_delta": [
+    0.44309200446790575,
+    0.1448339047948799
+  ],
+  "yaw_deg": 17.41543118039622,
+  "support_A_N": 20.371494596549535,
+  "support_B_N": 15.93013714669502,
+  "wall_s": 13.320054399999208
+}

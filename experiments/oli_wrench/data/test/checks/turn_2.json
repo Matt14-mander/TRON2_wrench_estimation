@@ -1,0 +1,24 @@
+{
+  "name": "turn_2",
+  "mass": 4.0,
+  "com_y": -0.16,
+  "compiled_ipos": [
+    0.0,
+    -0.16,
+    0.0
+  ],
+  "case": "turn",
+  "speed_input": 0.22,
+  "rate": 5.0,
+  "steps": 7000,
+  "extra_steps": 43,
+  "max_actuator_error": 0.0,
+  "box_xy_delta": [
+    0.6926342921006519,
+    0.19061599812558905
+  ],
+  "yaw_deg": 23.37666268488469,
+  "support_A_N": 14.822827954190263,
+  "support_B_N": 24.41828648280164,
+  "wall_s": 24.35237729999062
+}

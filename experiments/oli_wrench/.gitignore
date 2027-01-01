@@ -1,0 +1,8 @@
+# Keep the run metadata, tables and small ridge model in version control.
+/data/*/gt/
+/data/*/kinematics/
+/cache/
+/pred/
+/reruns/
+__pycache__/
+*.pyc

@@ -1,0 +1,24 @@
+{
+  "name": "dev1",
+  "mass": 4.7,
+  "com_y": -0.08,
+  "compiled_ipos": [
+    0.0,
+    -0.08,
+    0.0
+  ],
+  "case": "slow",
+  "speed_input": 0.18,
+  "rate": 0.0,
+  "steps": 7000,
+  "extra_steps": 0,
+  "max_actuator_error": 0.0,
+  "box_xy_delta": [
+    0.27898693354391246,
+    0.007988497577447401
+  ],
+  "yaw_deg": -2.400345160213568,
+  "support_A_N": 20.38001653743944,
+  "support_B_N": 25.732089472503752,
+  "wall_s": 15.299677400005748
+}

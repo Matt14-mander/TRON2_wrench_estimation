@@ -1,0 +1,9 @@
+# Match the original audit fingerprints on Windows and Linux.
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=crlf
+results/*.json text eol=crlf
+model/*.json text eol=crlf
+data/*/checks/*.json text eol=crlf
+*.npz binary
+*.png binary

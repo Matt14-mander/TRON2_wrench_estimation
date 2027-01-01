@@ -1,0 +1,13 @@
+{
+  "executor": "codex",
+  "executor_model": "GPT-6 (Codex)",
+  "executor_family": "openai",
+  "executor_model_source": "caller-declared",
+  "skill": "experiment-audit",
+  "run_id": "2027-01-01_run01",
+  "started_at": null,
+  "recorded_at": "2027-01-01T12:39:06+08:00",
+  "reviewer_backend": "codex",
+  "project_dir": "E:/Research/ARIS/OliCarry/wrench",
+  "note": "Original wall times of reviewer tool calls not available. Canonical native task path recorded."
+}

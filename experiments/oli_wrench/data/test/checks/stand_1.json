@@ -1,0 +1,24 @@
+{
+  "name": "stand_1",
+  "mass": 4.0,
+  "com_y": 0.16,
+  "compiled_ipos": [
+    0.0,
+    0.16,
+    0.0
+  ],
+  "case": "stand",
+  "speed_input": 0.0,
+  "rate": 0.0,
+  "steps": 7000,
+  "extra_steps": 0,
+  "max_actuator_error": 0.0,
+  "box_xy_delta": [
+    -0.005847129597795875,
+    0.0033764951068987574
+  ],
+  "yaw_deg": 0.5471079892157935,
+  "support_A_N": 23.94287948959693,
+  "support_B_N": 15.297618704892425,
+  "wall_s": 15.22645439999178
+}
